@@ -1,0 +1,114 @@
+{
+  "cities": [
+    { "name": "Bhopal", "state": "Madhya Pradesh", "tier": "Tier 2", "latitude": 23.2599, "longitude": 77.4126 },
+    { "name": "Gwalior", "state": "Madhya Pradesh", "tier": "Tier 2", "latitude": 26.2183, "longitude": 78.1828 },
+    { "name": "Indore", "state": "Madhya Pradesh", "tier": "Tier 2", "latitude": 22.7196, "longitude": 75.8577 },
+    { "name": "Jaipur", "state": "Rajasthan", "tier": "Tier 2", "latitude": 26.9124, "longitude": 75.7873 },
+    { "name": "Lucknow", "state": "Uttar Pradesh", "tier": "Tier 2", "latitude": 26.8467, "longitude": 80.9462 },
+    { "name": "Sehore", "state": "Madhya Pradesh", "tier": "Tier 3", "latitude": 23.2032, "longitude": 77.0844 },
+    { "name": "Datia", "state": "Madhya Pradesh", "tier": "Tier 3", "latitude": 25.6653, "longitude": 78.4609 }
+  ],
+  "treatments": [
+    {
+      "id": "diabetes-review",
+      "name": "Diabetes care & review",
+      "specialty": "Endocrinology",
+      "description": "Consultation and common investigations for ongoing diabetes care.",
+      "baseCosts": { "consultation": 500, "diagnostics": 900, "procedure": 0, "medicines": 650, "followUp": 300 }
+    },
+    {
+      "id": "cataract-surgery",
+      "name": "Cataract surgery (one eye)",
+      "specialty": "Ophthalmology",
+      "description": "Estimated package for routine cataract surgery and a standard lens.",
+      "baseCosts": { "consultation": 700, "diagnostics": 1400, "procedure": 18000, "medicines": 1600, "followUp": 900 }
+    },
+    {
+      "id": "knee-replacement",
+      "name": "Total knee replacement",
+      "specialty": "Orthopaedics",
+      "description": "Indicative estimate for an uncomplicated primary knee replacement.",
+      "baseCosts": { "consultation": 800, "diagnostics": 4500, "procedure": 165000, "medicines": 8500, "followUp": 2500 }
+    },
+    {
+      "id": "normal-delivery",
+      "name": "Normal delivery",
+      "specialty": "Obstetrics & Gynaecology",
+      "description": "Estimate for routine delivery with a short inpatient stay.",
+      "baseCosts": { "consultation": 600, "diagnostics": 2500, "procedure": 18000, "medicines": 3500, "followUp": 800 }
+    },
+    {
+      "id": "gallbladder",
+      "name": "Laparoscopic gallbladder surgery",
+      "specialty": "General Surgery",
+      "description": "Indicative package estimate for uncomplicated laparoscopic cholecystectomy.",
+      "baseCosts": { "consultation": 700, "diagnostics": 5500, "procedure": 52000, "medicines": 5000, "followUp": 1500 }
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "hamidia-bhopal", "name": "Hamidia Hospital", "city": "Bhopal", "category": "Government",
+      "address": "Royal Market, near Gandhi Medical College", "specialties": ["Endocrinology", "Orthopaedics", "General Surgery", "Ophthalmology"],
+      "services": ["Emergency", "Diagnostics", "Surgery", "Ayushman Bharat"], "rating": 4.1, "availability": "Available",
+      "latitude": 23.2634, "longitude": 77.4028, "doctors": ["d-mehta", "d-sharma"]
+    },
+    {
+      "id": "chirayu-bhopal", "name": "Chirayu Medical College & Hospital", "city": "Bhopal", "category": "Mid-tier Private",
+      "address": "Bairagarh, Bhopal", "specialties": ["Cardiology", "Orthopaedics", "Obstetrics & Gynaecology", "General Surgery"],
+      "services": ["Emergency", "Diagnostics", "ICU", "Surgery"], "rating": 4.4, "availability": "Available",
+      "latitude": 23.2921, "longitude": 77.3472, "doctors": ["d-khan", "d-patel"]
+    },
+    {
+      "id": "grmc-gwalior", "name": "J.A. Group of Hospitals", "city": "Gwalior", "category": "Government",
+      "address": "Lashkar, Gwalior", "specialties": ["Ophthalmology", "Orthopaedics", "General Surgery"],
+      "services": ["Emergency", "Diagnostics", "Surgery", "Ayushman Bharat"], "rating": 4.0, "availability": "Limited",
+      "latitude": 26.2088, "longitude": 78.1746, "doctors": ["d-singh", "d-gupta"]
+    },
+    {
+      "id": "bombay-hospital-indore", "name": "Bombay Hospital Indore", "city": "Indore", "category": "Corporate",
+      "address": "Ring Road, Indore", "specialties": ["Orthopaedics", "Cardiology", "Endocrinology", "General Surgery"],
+      "services": ["Emergency", "Diagnostics", "ICU", "Surgery"], "rating": 4.6, "availability": "Available",
+      "latitude": 22.6936, "longitude": 75.8821, "doctors": ["d-rao", "d-joshi"]
+    },
+    {
+      "id": "sms-jaipur", "name": "SMS Hospital", "city": "Jaipur", "category": "Government",
+      "address": "JLN Marg, Jaipur", "specialties": ["Ophthalmology", "Orthopaedics", "Obstetrics & Gynaecology", "General Surgery"],
+      "services": ["Emergency", "Diagnostics", "Surgery", "Ayushman Bharat"], "rating": 4.2, "availability": "Available",
+      "latitude": 26.2858, "longitude": 75.8172, "doctors": ["d-saxena", "d-kulkarni"]
+    },
+    {
+      "id": "kgmu-lucknow", "name": "King George's Medical University", "city": "Lucknow", "category": "Government",
+      "address": "Shah Mina Road, Chowk, Lucknow", "specialties": ["Endocrinology", "Ophthalmology", "Orthopaedics", "General Surgery"],
+      "services": ["Emergency", "Diagnostics", "Surgery", "Ayushman Bharat"], "rating": 4.3, "availability": "Limited",
+      "latitude": 26.8708, "longitude": 80.9128, "doctors": ["d-verma", "d-kapoor"]
+    },
+    {
+      "id": "sehore-district", "name": "District Hospital Sehore", "city": "Sehore", "category": "Government",
+      "address": "Near Collectorate, Sehore", "specialties": ["General Surgery", "Obstetrics & Gynaecology"],
+      "services": ["Emergency", "Diagnostics", "Ayushman Bharat"], "rating": 3.9, "availability": "Available",
+      "latitude": 23.2032, "longitude": 77.0844, "doctors": ["d-tiwari"]
+    },
+    {
+      "id": "datia-medical-college", "name": "Government Medical College Datia", "city": "Datia", "category": "Government",
+      "address": "Jhansi Road, Datia", "specialties": ["Orthopaedics", "General Surgery", "Ophthalmology"],
+      "services": ["Emergency", "Diagnostics", "Surgery", "Ayushman Bharat"], "rating": 4.0, "availability": "Available",
+      "latitude": 25.6698, "longitude": 78.4661, "doctors": ["d-chauhan"]
+    }
+  ],
+  "doctors": [
+    { "id": "d-mehta", "name": "Dr. Ananya Mehta", "specialty": "Endocrinology", "hospitalId": "hamidia-bhopal", "experience": 14, "consultationFee": 400 },
+    { "id": "d-sharma", "name": "Dr. Vivek Sharma", "specialty": "Orthopaedics", "hospitalId": "hamidia-bhopal", "experience": 18, "consultationFee": 500 },
+    { "id": "d-khan", "name": "Dr. Farah Khan", "specialty": "Obstetrics & Gynaecology", "hospitalId": "chirayu-bhopal", "experience": 12, "consultationFee": 800 },
+    { "id": "d-patel", "name": "Dr. Rohan Patel", "specialty": "General Surgery", "hospitalId": "chirayu-bhopal", "experience": 11, "consultationFee": 700 },
+    { "id": "d-singh", "name": "Dr. K. P. Singh", "specialty": "Ophthalmology", "hospitalId": "grmc-gwalior", "experience": 20, "consultationFee": 300 },
+    { "id": "d-gupta", "name": "Dr. Nidhi Gupta", "specialty": "Orthopaedics", "hospitalId": "grmc-gwalior", "experience": 10, "consultationFee": 350 },
+    { "id": "d-rao", "name": "Dr. Arjun Rao", "specialty": "Orthopaedics", "hospitalId": "bombay-hospital-indore", "experience": 16, "consultationFee": 1200 },
+    { "id": "d-joshi", "name": "Dr. Pooja Joshi", "specialty": "General Surgery", "hospitalId": "bombay-hospital-indore", "experience": 13, "consultationFee": 900 },
+    { "id": "d-saxena", "name": "Dr. Manish Saxena", "specialty": "Ophthalmology", "hospitalId": "sms-jaipur", "experience": 22, "consultationFee": 400 },
+    { "id": "d-kulkarni", "name": "Dr. Aditi Kulkarni", "specialty": "Obstetrics & Gynaecology", "hospitalId": "sms-jaipur", "experience": 17, "consultationFee": 400 },
+    { "id": "d-verma", "name": "Dr. R. K. Verma", "specialty": "Endocrinology", "hospitalId": "kgmu-lucknow", "experience": 19, "consultationFee": 450 },
+    { "id": "d-kapoor", "name": "Dr. Simran Kapoor", "specialty": "Orthopaedics", "hospitalId": "kgmu-lucknow", "experience": 15, "consultationFee": 500 },
+    { "id": "d-tiwari", "name": "Dr. Shalini Tiwari", "specialty": "Obstetrics & Gynaecology", "hospitalId": "sehore-district", "experience": 9, "consultationFee": 250 },
+    { "id": "d-chauhan", "name": "Dr. Ajay Chauhan", "specialty": "Orthopaedics", "hospitalId": "datia-medical-college", "experience": 12, "consultationFee": 300 }
+  ]
+}

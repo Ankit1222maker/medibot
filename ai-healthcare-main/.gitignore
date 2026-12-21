@@ -1,0 +1,14 @@
+references/
+node_modules/
+.next/
+out/
+coverage/
+.env
+.env.*
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.tsbuildinfo
+next-env.d.ts
+data/aarogyapath.db
