@@ -1,6 +1,6 @@
-# AarogyaPath
+# MediBot
 
-AarogyaPath is a local-first healthcare navigator prototype for India. It brings
+MediBot is a local-first healthcare navigator prototype for India. It brings
 care-pathway guidance, indicative treatment costs, facility and doctor
 discovery, comparisons, and personal planning into one responsive application.
 The bundled directory and pricing data are synthetic and intended for demos.
@@ -163,7 +163,7 @@ grade database with backups.
 
 ## Privacy and safety
 
-- AarogyaPath provides healthcare navigation, not medical diagnosis, treatment,
+- MediBot provides healthcare navigation, not medical diagnosis, treatment,
   prescriptions, or emergency response. Consult a qualified clinician; call
   **112** for an emergency.
 - Report files are read in the browser and are not uploaded or stored by the
@@ -173,7 +173,7 @@ grade database with backups.
   contents are processed in the browser; OCR quality depends on scan clarity
   and language.
 - Browser speech recognition support and voice quality vary. The browser may
-  process microphone audio using its own speech service; AarogyaPath does not
+  process microphone audio using its own speech service; MediBot does not
   send the audio to its API. For a production deployment needing consistent
   Hindi/English quality and explicit provider controls, the optional Google
   Cloud integration sends microphone audio and spoken reply text to Google

@@ -50,17 +50,16 @@ export function AppShell({
   const links =
     mode === "admin"
       ? [
-          { href: "/admin", label: "Overview", icon: LayoutDashboard },
-          { href: "/admin/pricing", label: "Pricing & availability", icon: IndianRupee },
-        ]
+        { href: "/admin", label: "Overview", icon: LayoutDashboard },
+        { href: "/admin/pricing", label: "Pricing & availability", icon: IndianRupee },
+      ]
       : patientLinks;
 
   return (
     <div className="min-h-screen bg-canvas">
       <aside
-        className={`fixed inset-y-0 left-0 z-30 flex w-[248px] flex-col border-r border-line bg-white px-4 py-6 transition-transform lg:translate-x-0 ${
-          menuOpen ? "translate-x-0" : "-translate-x-full"
-        }`}
+        className={`fixed inset-y-0 left-0 z-30 flex w-[248px] flex-col border-r border-line bg-white px-4 py-6 transition-transform lg:translate-x-0 ${menuOpen ? "translate-x-0" : "-translate-x-full"
+          }`}
       >
         <Link href="/patient" className="flex items-center gap-3 px-3">
           <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-forest text-white">
@@ -68,7 +67,7 @@ export function AppShell({
           </span>
           <span>
             <span className="block text-[17px] font-bold tracking-tight text-ink">
-              AarogyaPath
+              MediBot
             </span>
             <span className="block text-[11px] font-medium text-muted">
               CARE, WITH CLARITY
@@ -90,11 +89,10 @@ export function AppShell({
                 key={href}
                 href={href}
                 onClick={() => setMenuOpen(false)}
-                className={`flex items-center gap-3 rounded-xl px-3 py-2.5 text-[13px] font-medium transition ${
-                  active
+                className={`flex items-center gap-3 rounded-xl px-3 py-2.5 text-[13px] font-medium transition ${active
                     ? "bg-mint text-forest"
                     : "text-[#64746e] hover:bg-[#f4f7f5] hover:text-ink"
-                }`}
+                  }`}
               >
                 <Icon size={17} strokeWidth={active ? 2.2 : 1.8} />
                 {label}

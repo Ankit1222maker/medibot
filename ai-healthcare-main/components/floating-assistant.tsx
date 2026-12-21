@@ -77,7 +77,7 @@ export function FloatingAssistant() {
     setSpeechSupported(
       Boolean(
         speechWindow.SpeechRecognition ||
-          speechWindow.webkitSpeechRecognition,
+        speechWindow.webkitSpeechRecognition,
       ),
     );
     let active = true;
@@ -92,8 +92,8 @@ export function FloatingAssistant() {
         setSpeechSupported(
           Boolean(
             speechWindow.SpeechRecognition ||
-              speechWindow.webkitSpeechRecognition ||
-              (config.googleCloudEnabled && "MediaRecorder" in window),
+            speechWindow.webkitSpeechRecognition ||
+            (config.googleCloudEnabled && "MediaRecorder" in window),
           ),
         );
       })
@@ -412,7 +412,7 @@ export function FloatingAssistant() {
     <div className="fixed bottom-5 right-5 z-50">
       {open && (
         <section
-          aria-label="AarogyaPath voice assistant"
+          aria-label="MediBot voice assistant"
           className="mb-3 flex h-[min(640px,calc(100dvh-110px))] w-[min(380px,calc(100vw-32px))] flex-col overflow-hidden rounded-[22px] border border-line bg-white shadow-[0_18px_70px_rgba(26,48,43,0.2)]"
         >
           <header className="flex items-center justify-between border-b border-line bg-white px-4 py-3">
@@ -421,7 +421,7 @@ export function FloatingAssistant() {
                 <Bot size={19} />
               </span>
               <div>
-                <p className="text-[12px] font-semibold text-ink">AarogyaPath care guide</p>
+                <p className="text-[12px] font-semibold text-ink">MediBot care guide</p>
                 <p className="text-[9px] text-muted">English · हिन्दी · Not a diagnosis</p>
               </div>
             </div>
@@ -436,11 +436,10 @@ export function FloatingAssistant() {
                     setLanguage(value);
                   }}
                   aria-pressed={language === value}
-                  className={`rounded-md px-2 py-1 text-[9px] font-semibold ${
-                    language === value
+                  className={`rounded-md px-2 py-1 text-[9px] font-semibold ${language === value
                       ? "bg-mint text-forest"
                       : "text-muted hover:bg-canvas"
-                  }`}
+                    }`}
                 >
                   {value === "en" ? "EN" : "हि"}
                 </button>
@@ -465,11 +464,10 @@ export function FloatingAssistant() {
             {messages.map((message, index) => (
               <div
                 key={`${message.role}-${index}`}
-                className={`max-w-[92%] rounded-2xl px-3 py-2.5 text-[10px] leading-relaxed ${
-                  message.role === "user"
+                className={`max-w-[92%] rounded-2xl px-3 py-2.5 text-[10px] leading-relaxed ${message.role === "user"
                     ? "self-end rounded-tr-md bg-forest text-white"
                     : "self-start rounded-tl-md border border-line bg-white text-[#52645d]"
-                }`}
+                  }`}
               >
                 {message.text}
                 {message.specialties && message.specialties.length > 0 && (
@@ -532,11 +530,10 @@ export function FloatingAssistant() {
                       : "Speak in the selected language"
                     : "Voice input is not supported in this browser"
                 }
-                className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${
-                  listening
+                className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${listening
                     ? "animate-pulse bg-[#fff0ed] text-[#b05d4f]"
                     : "text-forest hover:bg-mint"
-                } disabled:cursor-not-allowed disabled:opacity-40`}
+                  } disabled:cursor-not-allowed disabled:opacity-40`}
               >
                 {listening ? <MicOff size={15} /> : <Mic size={15} />}
               </button>
@@ -582,12 +579,12 @@ export function FloatingAssistant() {
                   : speechSupported
                     ? useGoogleCloud
                       ? "Google Cloud voice is enabled only with your consent."
-                      : "Browser speech is active; audio is not sent to AarogyaPath."
+                      : "Browser speech is active; audio is not sent to MediBot."
                     : "Voice input is unavailable in this browser. You can still type."}
               {" "}For emergencies, call 112.
             </p>
             <p className="mt-1 px-1 text-[8px] leading-relaxed text-muted">
-              Typed concerns go to AarogyaPath; if a hosted AI provider is configured, it may process message text.
+              Typed concerns go to MediBot; if a hosted AI provider is configured, it may process message text.
             </p>
           </div>
         </section>
@@ -601,7 +598,7 @@ export function FloatingAssistant() {
       >
         {open ? <X size={18} /> : <MessageCircle size={19} />}
         <span className="text-[11px] font-semibold">
-          {open ? "Close" : "Ask AarogyaPath"}
+          {open ? "Close" : "Ask MediBot"}
         </span>
       </button>
     </div>

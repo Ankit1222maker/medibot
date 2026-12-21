@@ -111,7 +111,7 @@ export default function VoiceAssistant() {
       setError(
         err instanceof Error
           ? err.message
-          : "Could not connect to AarogyaPath AI."
+          : "Could not connect to MediBot AI."
       );
     } finally {
       setLoading(false);
@@ -157,7 +157,7 @@ export default function VoiceAssistant() {
     <section className="mx-auto w-full max-w-xl rounded-2xl border bg-white p-6 shadow-lg">
       <div className="mb-5 text-center">
         <h2 className="text-2xl font-bold text-gray-900">
-          AarogyaPath AI Assistant
+          MediBot AI Assistant
         </h2>
         <p className="mt-2 text-sm text-gray-600">
           Speak your healthcare question and get an AI response.
@@ -169,11 +169,10 @@ export default function VoiceAssistant() {
           type="button"
           onClick={recording ? stopRecording : startRecording}
           disabled={loading}
-          className={`flex h-20 w-20 items-center justify-center rounded-full text-3xl text-white shadow-md transition ${
-            recording
+          className={`flex h-20 w-20 items-center justify-center rounded-full text-3xl text-white shadow-md transition ${recording
               ? "animate-pulse bg-red-600"
               : "bg-blue-600 hover:bg-blue-700"
-          } disabled:cursor-not-allowed disabled:opacity-50`}
+            } disabled:cursor-not-allowed disabled:opacity-50`}
           aria-label={recording ? "Stop recording" : "Start recording"}
         >
           {recording ? "■" : "🎙️"}
@@ -183,7 +182,7 @@ export default function VoiceAssistant() {
           {recording
             ? "Recording... Tap to stop"
             : loading
-              ? "AarogyaPath is thinking..."
+              ? "MediBot is thinking..."
               : "Tap the microphone to speak"}
         </p>
       </div>
@@ -198,7 +197,7 @@ export default function VoiceAssistant() {
       {reply && (
         <div className="mt-4 rounded-xl bg-green-50 p-4">
           <h3 className="font-semibold text-green-900">
-            AarogyaPath response
+            MediBot response
           </h3>
 
           <p className="mt-2 whitespace-pre-wrap text-gray-800">

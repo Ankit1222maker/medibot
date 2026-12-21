@@ -144,7 +144,7 @@ export default function ReportReaderPage() {
           <div className="rounded-[22px] border border-[#dce9df] bg-[#f5f9f6] p-5">
             <div className="flex items-center gap-2 text-[12px] font-semibold text-forest"><LockKeyhole size={15} /> Privacy, by design</div>
             <ul className="mt-3 space-y-2.5 text-[10px] leading-relaxed text-[#607168]">
-              <li className="flex gap-2"><CheckCircle2 size={13} className="mt-0.5 shrink-0 text-forest" /> Your selected file is processed in this browser and is not saved by AarogyaPath.</li>
+              <li className="flex gap-2"><CheckCircle2 size={13} className="mt-0.5 shrink-0 text-forest" /> Your selected file is processed in this browser and is not saved by MediBot.</li>
               <li className="flex gap-2"><CheckCircle2 size={13} className="mt-0.5 shrink-0 text-forest" /> The extracted text is sent to this app’s summary endpoint only after you press “Summarize”.</li>
               <li className="flex gap-2"><CheckCircle2 size={13} className="mt-0.5 shrink-0 text-forest" /> If you configure a hosted AI provider, report text is sent to that provider for processing.</li>
               <li className="flex gap-2"><CheckCircle2 size={13} className="mt-0.5 shrink-0 text-forest" /> OCR may load its public language model from Tesseract.js CDN; report pixels stay in your browser.</li>
