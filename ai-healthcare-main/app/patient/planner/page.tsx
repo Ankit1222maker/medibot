@@ -287,7 +287,7 @@ export default function PlannerPage() {
             <div className="mt-4 rounded-xl border border-[#e9ede9] bg-[#fafcfb] p-3">
               <label className="flex cursor-pointer items-start gap-2 text-[9px] leading-relaxed text-[#5b6c64]">
                 <input type="checkbox" checked={consented} onChange={(event) => setConsented(event.target.checked)} className="mt-0.5 accent-forest" />
-                <span>I consent to storing this optional profile in this browser’s local storage. It is not sent to AarogyaPath’s server.</span>
+                <span>I consent to storing this optional profile in this browser’s local storage. It is not sent to MediBot’s server.</span>
               </label>
             </div>
             <div className="mt-4 space-y-3">

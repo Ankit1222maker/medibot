@@ -31,7 +31,7 @@ const languageNames: Record<Language, string> = {
 };
 
 const opening: Record<Language, string> = {
-  en: "Hello! I am AarogyaPath. Tell me what you are experiencing, and I will provide general healthcare information and suggest a sensible next step. I cannot diagnose or replace a doctor.",
+  en: "Hello! I am MediBot. Tell me what you are experiencing, and I will provide general healthcare information and suggest a sensible next step. I cannot diagnose or replace a doctor.",
   hi: "नमस्ते! मैं आरोग्यपथ हूँ। अपनी परेशानी बताएं। मैं आपको सामान्य स्वास्थ्य जानकारी और अगला उचित कदम समझाने में मदद करूँगा। मैं डॉक्टर का विकल्प नहीं हूँ।",
   bn: "নমস্কার! আমি আরোগ্যপথ। আপনার কী সমস্যা হচ্ছে তা বলুন। আমি সাধারণ স্বাস্থ্য তথ্য এবং পরবর্তী উপযুক্ত পদক্ষেপ জানাতে সাহায্য করব। আমি চিকিৎসকের বিকল্প নই।",
 };
@@ -398,7 +398,7 @@ export default function AssistantPage() {
 
               <div>
                 <p className="text-[13px] font-semibold text-ink">
-                  AarogyaPath care guide
+                  MediBot care guide
                 </p>
                 <p className="mt-0.5 text-[10px] text-muted">
                   General healthcare information
@@ -413,11 +413,10 @@ export default function AssistantPage() {
                   key={value}
                   type="button"
                   onClick={() => changeLanguage(value)}
-                  className={`rounded-md px-3 py-2 text-[10px] font-semibold ${
-                    language === value
+                  className={`rounded-md px-3 py-2 text-[10px] font-semibold ${language === value
                       ? "bg-white text-forest shadow-sm"
                       : "text-muted"
-                  }`}
+                    }`}
                 >
                   {languageNames[value]}
                 </button>
@@ -443,18 +442,16 @@ export default function AssistantPage() {
             {messages.map((message, index) => (
               <div
                 key={`${message.role}-${index}`}
-                className={`flex max-w-[90%] gap-3 ${
-                  message.role === "user"
+                className={`flex max-w-[90%] gap-3 ${message.role === "user"
                     ? "ml-auto flex-row-reverse"
                     : ""
-                }`}
+                  }`}
               >
                 <span
-                  className={`mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg ${
-                    message.role === "user"
+                  className={`mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg ${message.role === "user"
                       ? "bg-[#eaf0fb] text-[#5b78aa]"
                       : "bg-mint text-forest"
-                  }`}
+                    }`}
                 >
                   {message.role === "user" ? (
                     <UserRound size={14} />
@@ -464,11 +461,10 @@ export default function AssistantPage() {
                 </span>
 
                 <div
-                  className={`rounded-2xl px-4 py-3 text-[12px] leading-relaxed ${
-                    message.role === "user"
+                  className={`rounded-2xl px-4 py-3 text-[12px] leading-relaxed ${message.role === "user"
                       ? "rounded-tr-md bg-forest text-white"
                       : "rounded-tl-md border border-line bg-white text-[#4f625b]"
-                  }`}
+                    }`}
                 >
                   {message.text}
                 </div>
@@ -523,11 +519,10 @@ export default function AssistantPage() {
                 disabled={busy || voiceBusy}
                 title={recording ? "Stop recording" : "Start recording"}
                 aria-label={recording ? "Stop recording" : "Start recording"}
-                className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-white ${
-                  recording
+                className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-white ${recording
                     ? "bg-red-600"
                     : "bg-forest hover:bg-[#185c47]"
-                } disabled:cursor-not-allowed disabled:opacity-40`}
+                  } disabled:cursor-not-allowed disabled:opacity-40`}
               >
                 {recording ? <Square size={17} /> : <Mic size={18} />}
               </button>

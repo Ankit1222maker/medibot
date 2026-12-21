@@ -127,7 +127,7 @@ export default function EmergencyPage() {
             <div>
               <p className="text-[10px] font-semibold uppercase tracking-[0.13em] text-white/75">Immediate emergency?</p>
               <h2 className="mt-1 text-[21px] font-semibold">Call 112 now</h2>
-              <p className="mt-1 max-w-[500px] text-[10px] leading-relaxed text-white/80">AarogyaPath is not an emergency service. Do not wait for this directory if someone needs urgent medical help.</p>
+              <p className="mt-1 max-w-[500px] text-[10px] leading-relaxed text-white/80">MediBot is not an emergency service. Do not wait for this directory if someone needs urgent medical help.</p>
             </div>
           </div>
           <a href="tel:112" className="inline-flex min-w-[170px] items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-[13px] font-bold text-[#a8453e] shadow-sm hover:bg-[#fff5f3]"><Phone size={17} /> Call 112</a>
